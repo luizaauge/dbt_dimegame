@@ -69,18 +69,18 @@ class DimeGame:
             if self.coins < 2:
                 return "Não é o momento de pedir nada."
             elif self.coins < 4:
-                return "Faça de bom grado, sem reclamar."
+                return "Peça gentilmente e aceite não como resposta."
             elif self.coins < 8:
-                return "Diga não, mas reconsidere se necessário."
+                return "Peça com confiança, mas aceite não como resposta."
             else:
                 return "Diga não com muita firmeza."
         elif self.mode == self.MODE_DIZER_NAO:
             if self.coins <= 2:
                 return "Faça sem esperar que seja solicitado."
             elif self.coins < 4:
-                return "Peça gentilmente e aceite não como resposta."
+                return "Faça de bom grado, sem reclamar"
             elif self.coins < 8:
-                return "Peça com confiança, mas aceite não como resposta."
+                return "Diga não, mas reconsidere se necessário."
             else:
                 return "Diga não com muita firmeza."
         return ""

@@ -4,18 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cbf4bf93-ff20-4ddc-8593-463ac9944d90" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/dbt_dimegame.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/questions/dizer_nao.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/questions/quando_pedir.csv" afterDir="false" />
+    <list default="true" id="cbf4bf93-ff20-4ddc-8593-463ac9944d90" name="Changes" comment="Initial commit: Jogo da Moeda — DBT Dime Game para falantes de português">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,44 +14,40 @@
   </component>
   <component name="CopilotPersistence">
     <persistenceIdMap>
-      <entry key="_C:/Users/luiza/PycharmProjects/dbt_dimegame" value="3Czhc3g1he9j7AvQn8h2RTCFntN" />
+      <entry key="_C:/Users/luiza/PycharmProjects/dbt_dimegame" value="3D05grfOip3OFJYpr8WHrsFzXhb" />
     </persistenceIdMap>
-  </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="Python Script" />
-      </list>
-    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 8
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "luizaauge"
+  }
 }]]></component>
-  <component name="ProjectId" id="3Czhc3g1he9j7AvQn8h2RTCFntN" />
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/luizaauge/dbt_dimegame.git",
+    "accountId": "35406e43-2331-4518-9805-a5a77a03daf8"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="3D05grfOip3OFJYpr8WHrsFzXhb" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.app.executor": "Run",
-    "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
     "last_opened_file_path": "C:/Users/luiza/PycharmProjects/dbt_dimegame"
   }
 }]]></component>
-  <component name="RecentsManager">
-    <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\luiza\PycharmProjects\dbt_dimegame" />
-    </key>
-  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -71,24 +57,17 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="cbf4bf93-ff20-4ddc-8593-463ac9944d90" name="Changes" comment="" />
-      <created>1777394382136</created>
+      <changelist id="cbf4bf93-ff20-4ddc-8593-463ac9944d90" name="Changes" comment="Initial commit: Jogo da Moeda — DBT Dime Game para falantes de português" />
+      <created>1777406260750</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1777394382136</updated>
+      <updated>1777406260750</updated>
     </task>
     <servers />
   </component>
-  <component name="Vcs.Log.Tabs.Properties">
-    <option name="TAB_STATES">
-      <map>
-        <entry key="MAIN">
-          <value>
-            <State />
-          </value>
-        </entry>
-      </map>
-    </option>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit: Jogo da Moeda — DBT Dime Game para falantes de português" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit: Jogo da Moeda — DBT Dime Game para falantes de português" />
   </component>
   <component name="github-copilot-workspace">
     <instructionFileLocations>

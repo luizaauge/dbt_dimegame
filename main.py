@@ -73,7 +73,7 @@ class DimeGame:
             elif self.coins < 8:
                 return "Peça com confiança, mas aceite não como resposta."
             else:
-                return "Diga não com muita firmeza."
+                return "Peça com confiança. Não aceite não como resposta."
         elif self.mode == self.MODE_DIZER_NAO:
             if self.coins <= 2:
                 return "Faça sem esperar que seja solicitado."

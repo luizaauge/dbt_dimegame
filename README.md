@@ -16,7 +16,7 @@ As plataformas que disponibilizam essa ferramenta online existem apenas em ingl�
 
 ## 🖥️ Demo
 
-> 🔗 _[Link do app após deploy no Streamlit Cloud]_
+> 🔗 _https://dbt-dime-game.streamlit.app/_
 
 ---
 
@@ -147,7 +147,7 @@ O app abrirá automaticamente em `http://localhost:8501`.
 A **Terapia Comportamental Dialética (DBT)** foi desenvolvida pela psicóloga Marsha Linehan e é amplamente utilizada no tratamento de desregulação emocional. O módulo de **Efetividade Interpessoal** da DBT inclui o Dime Game como ferramenta para ajudar pacientes a tomarem decisões mais equilibradas em situações de conflito ou negociação.
 
 Recursos para saber mais (em inglês):
-- [DBT Self Help — Dime Game](https://dbtselfhelp.com)
+- [DBT Self Help](https://dbtselfhelp.com)
 - [Linehan Institute](https://linehaninstitute.org)
 
 ---
